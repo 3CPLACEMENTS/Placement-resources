@@ -22,3 +22,24 @@
 [submodule "resources/LoveBabbar-450"]
 	path = resources/LoveBabbar-450
 	url = https://github.com/viren-sureja/Love-Babbar-450.git
+[submodule "hackathon-resources/hackathon-starter"]
+	path = hackathon-resources/hackathon-starter
+	url = https://github.com/sahat/hackathon-starter.git
+[submodule "hackathon-resources/public-apis"]
+	path = hackathon-resources/public-apis
+	url = https://github.com/public-apis/public-apis.git
+[submodule "hackathon-resources/free-for-dev"]
+	path = hackathon-resources/free-for-dev
+	url = https://github.com/ripienaar/free-for-dev.git
+[submodule "hackathon-resources/first-contributions"]
+	path = hackathon-resources/first-contributions
+	url = https://github.com/firstcontributions/first-contributions.git
+[submodule "hackathon-resources/awesome-readme"]
+	path = hackathon-resources/awesome-readme
+	url = https://github.com/matiassingers/awesome-readme.git
+[submodule "hackathon-resources/self-hosted"]
+	path = hackathon-resources/self-hosted
+	url = https://github.com/awesome-selfhosted/awesome-selfhosted.git
+[submodule "hackathon-resources/system-design"]
+	path = hackathon-resources/system-design
+	url = https://github.com/donnemartin/system-design-primer.git
