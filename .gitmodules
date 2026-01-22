@@ -1,0 +1,24 @@
+[submodule "resources/DSA-Core"]
+	path = resources/DSA-Core
+	url = https://github.com/thepranaygupta/Data-Structures-and-Algorithms.git
+[submodule "resources/DSA-Practice"]
+	path = resources/DSA-Practice
+	url = https://github.com/bollwarm/DataStructuresAlgorithms.git
+[submodule "resources/DSA-Java-Bootcamp"]
+	path = resources/DSA-Java-Bootcamp
+	url = https://github.com/kunal-kushwaha/DSA-Bootcamp-Java.git
+[submodule "resources/JS-Algorithms"]
+	path = resources/JS-Algorithms
+	url = https://github.com/trekhleb/javascript-algorithms.git
+[submodule "resources/LeetCode-Resources"]
+	path = resources/LeetCode-Resources
+	url = https://github.com/ashishps1/awesome-leetcode-resources.git
+[submodule "resources/DSA-Resources"]
+	path = resources/DSA-Resources
+	url = https://github.com/GDSC-KIIT/DSA-Resources.git
+[submodule "resources/All-DSA-Sheets"]
+	path = resources/All-DSA-Sheets
+	url = https://github.com/GFGSC-RTU/All-DSA-Sheets.git
+[submodule "resources/LoveBabbar-450"]
+	path = resources/LoveBabbar-450
+	url = https://github.com/viren-sureja/Love-Babbar-450.git
